@@ -60,15 +60,15 @@ Teachers can view attendance, daily menus, and their bills.
 
 ### Login Page
 
-![Login Page](screenshots/login.png)
+![Login Page](screenshots/login.PNG)
 
 ### Admin Dashboard
 
-![Admin Dashboard](screenshots/admin_dashboard.png)
+![Admin Dashboard](screenshots/admin_dashboard.PNG)
 
 ### Teacher Dashboard
 
-![Teacher Dashboard](screenshots/teacher_dashboard.png)
+![Teacher Dashboard](screenshots/teacher_dashboard.PNG)
 
 ---
 
